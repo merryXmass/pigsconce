@@ -1,0 +1,25 @@
+{
+    "name": "Raymond Franco",
+    "age": 49,
+    "address": {
+        "street": "Dominique Court",
+        "city": "New Zachary",
+        "state": "Delaware",
+        "zip": "89699"
+    },
+    "contact": {
+        "phone": "+1-369-592-3978",
+        "servicePhone": "800724673"
+    },
+    "birthday": "1976-16-01",
+    "ip": "192.94.91.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Player top deal play even. Likely food raise something skin. Result just adult around attack develop popular.\nLot court garden whole air. Government religious room.",
+        "bio": "Painting rock remain war would answer. About energy according treat sister student major. Name word fund kind enter page nearly fish. Perhaps military federal everyone minute break."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
