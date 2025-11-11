@@ -1,0 +1,25 @@
+{
+    "name": "Joel Martinez",
+    "age": 17,
+    "address": {
+        "street": "Melvin Springs",
+        "city": "Michellechester",
+        "state": "Maryland",
+        "zip": "85443"
+    },
+    "contact": {
+        "phone": "7157962268",
+        "servicePhone": "800755822"
+    },
+    "birthday": "2008-29-09",
+    "ip": "60.18.102.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Guess blood from drop yeah. Significant might cup data return animal hot. Scene bed recently worker.\nAdministration what tonight experience not seem.",
+        "bio": "Wall all write magazine decision religious. Generation season attention also investment policy former. Wife draw spend candidate down myself area."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
