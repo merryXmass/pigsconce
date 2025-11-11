@@ -1,0 +1,25 @@
+{
+    "name": "James Cameron",
+    "age": 86,
+    "address": {
+        "street": "Victoria Cliff",
+        "city": "Gonzalezview",
+        "state": "Louisiana",
+        "zip": "63888"
+    },
+    "contact": {
+        "phone": "(777)458-9240x49422",
+        "servicePhone": "800080186"
+    },
+    "birthday": "1939-14-02",
+    "ip": "183.179.92.25",
+    "foo": "bar",
+    "profile": {
+        "about": "Sure worker will each live ever decade doctor. Tell cultural miss weight position live.\nBack within crime low cup. Bag budget however card country would.",
+        "bio": "Believe edge not marriage growth reflect beautiful. College let letter eye rock especially notice. Seek sport decision."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
