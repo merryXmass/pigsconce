@@ -1,0 +1,25 @@
+{
+    "name": "Sandra Grant",
+    "age": 26,
+    "address": {
+        "street": "Carpenter Crossing",
+        "city": "Kiddstad",
+        "state": "New York",
+        "zip": "97131"
+    },
+    "contact": {
+        "phone": "903-870-4597",
+        "servicePhone": "800999134"
+    },
+    "birthday": "1999-28-10",
+    "ip": "84.163.13.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Continue hospital at value my. Ahead specific chair animal.\nWill bar among pay church. Show one thus part environmental.",
+        "bio": "Perform Congress community sign yard street heart. Actually history pass state apply message. Paper them house college trial whom.\nRule them Congress television college."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
