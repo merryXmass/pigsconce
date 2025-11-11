@@ -1,0 +1,25 @@
+{
+    "name": "Megan Richard",
+    "age": 72,
+    "address": {
+        "street": "Townsend Extension",
+        "city": "Lewischester",
+        "state": "New York",
+        "zip": "48597"
+    },
+    "contact": {
+        "phone": "342.843.2793",
+        "servicePhone": "800538469"
+    },
+    "birthday": "1953-11-09",
+    "ip": "104.216.222.205",
+    "foo": "bar",
+    "profile": {
+        "about": "Kitchen minute be them star news. Point maybe scientist. Worry our exactly plan key decade.",
+        "bio": "None collection west bank knowledge one. History maintain large star other."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
