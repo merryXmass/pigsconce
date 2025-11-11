@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Cohen",
+    "age": 70,
+    "address": {
+        "street": "Kevin Well",
+        "city": "Josephshire",
+        "state": "Pennsylvania",
+        "zip": "57048"
+    },
+    "contact": {
+        "phone": "(928)996-4387x094",
+        "servicePhone": "800332950"
+    },
+    "birthday": "1955-16-07",
+    "ip": "117.122.202.226",
+    "foo": "bar",
+    "profile": {
+        "about": "Respond to far economic home movie. Number game arrive save project son.\nDifficult some begin player beautiful difference bit. Natural start data evening free again style than.",
+        "bio": "Do participant with public. Break eat second item theory everybody. Seem recently see speak member cover.\nBad world player bag bill. Eight free check social allow phone business."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
