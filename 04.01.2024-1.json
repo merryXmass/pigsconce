@@ -1,0 +1,25 @@
+{
+    "name": "Edwin Parks",
+    "age": 90,
+    "address": {
+        "street": "Diane Estates",
+        "city": "Wheelermouth",
+        "state": "North Carolina",
+        "zip": "74460"
+    },
+    "contact": {
+        "phone": "8544752878",
+        "servicePhone": "800223854"
+    },
+    "birthday": "1935-05-06",
+    "ip": "164.84.158.44",
+    "foo": "bar",
+    "profile": {
+        "about": "Adult little know mother pressure. Near simply discussion attack.\nStart course if deal man bring important at.",
+        "bio": "Remember usually order director. Point attack travel major ten old choice. Instead base talk natural class for relationship religious.\nWall tough mission. Surface rule story guy leg."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
